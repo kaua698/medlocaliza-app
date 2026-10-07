@@ -1,28 +1,40 @@
 {
   "expo": {
-    "name": "medlocaliza",
+    "name": "MedLocaliza",
     "slug": "medlocaliza",
     "version": "1.0.0",
     "orientation": "portrait",
     "icon": "./assets/icon.png",
     "userInterfaceStyle": "light",
-    "newArchEnabled": true,
     "splash": {
       "image": "./assets/splash-icon.png",
       "resizeMode": "contain",
       "backgroundColor": "#ffffff"
     },
     "ios": {
-      "supportsTablet": true
+      "supportsTablet": true,
+      "infoPlist": {
+        "NSLocationWhenInUseUsageDescription": "O MedLocaliza usa sua localização para mostrar as farmácias com o medicamento mais próximas de você."
+      }
     },
     "android": {
       "adaptiveIcon": {
         "foregroundImage": "./assets/adaptive-icon.png",
         "backgroundColor": "#ffffff"
       },
-      "edgeToEdgeEnabled": true,
       "predictiveBackGestureEnabled": false
     },
+    "plugins": [
+      [
+        "expo-location",
+        {
+          "locationAlwaysAndWhenInUsePermission": "O MedLocaliza usa sua localização para mostrar as farmácias com o medicamento mais próximas de você.",
+          "locationWhenInUsePermission": "O MedLocaliza usa sua localização para mostrar as farmácias com o medicamento mais próximas de você."
+        }
+      ],
+      "expo-font",
+      "expo-status-bar"
+    ],
     "web": {
       "favicon": "./assets/favicon.png"
     }
